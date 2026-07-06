@@ -1,0 +1,365 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="ca"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Erganis | Treballa sense dolor, amb estil</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#1c1b1a",
+                    "on-primary-container": "#858383",
+                    "tertiary-fixed-dim": "#cac6c4",
+                    "primary-container": "#1c1b1b",
+                    "surface-container": "#efeded",
+                    "on-secondary-fixed": "#0b1f18",
+                    "secondary-fixed": "#d1e8dd",
+                    "on-surface-variant": "#444748",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "primary-fixed": "#e5e2e1",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#eae8e7",
+                    "secondary-fixed-dim": "#b5ccc1",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-surface": "#1b1c1c",
+                    "on-tertiary-container": "#868382",
+                    "outline": "#747878",
+                    "surface-variant": "#e4e2e2",
+                    "on-secondary-fixed-variant": "#374b43",
+                    "inverse-on-surface": "#f2f0f0",
+                    "on-background": "#1b1c1c",
+                    "secondary": "#4e635a",
+                    "surface-container-highest": "#e4e2e2",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "tertiary-fixed": "#e6e2df",
+                    "inverse-primary": "#c8c6c5",
+                    "surface-container-low": "#f5f3f3",
+                    "on-secondary-container": "#52675e",
+                    "surface-bright": "#fbf9f8",
+                    "surface-dim": "#dbd9d9",
+                    "primary": "#000000",
+                    "surface": "#fbf9f8",
+                    "on-error": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#484645",
+                    "error-container": "#ffdad6",
+                    "background": "#fbf9f8",
+                    "on-primary-fixed-variant": "#474746",
+                    "inverse-surface": "#303030",
+                    "tertiary": "#000000",
+                    "surface-tint": "#5f5e5e",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#1c1b1a",
+                    "outline-variant": "#c4c7c7",
+                    "secondary-container": "#cee5da"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "section-gap": "120px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "stack-lg": "32px",
+                    "margin-desktop": "64px",
+                    "stack-sm": "8px",
+                    "stack-md": "16px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Lexend"],
+                    "button": ["Lexend"],
+                    "body-lg": ["Lexend"],
+                    "body-md": ["Lexend"],
+                    "display-lg-mobile": ["Lexend"],
+                    "label-caps": ["Lexend"],
+                    "headline-md": ["Lexend"],
+                    "display-lg": ["Lexend"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "400"}],
+                    "button": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "300"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "300"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "300"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "300"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #fbf9f8;
+            color: #1b1c1c;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .before-after-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 4px;
+            height: 100vh;
+            background: #000;
+            cursor: col-resize;
+        }
+        .reveal-content {
+            clip-path: inset(0 0 0 var(--percent));
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface dark:bg-surface border-b border-outline-variant/10 dark:border-outline-variant/20">
+<nav class="flex justify-between items-center px-6 md:px-margin-desktop py-6 w-full max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-on-surface tracking-tighter">
+                Erganis
+            </div>
+<div class="hidden md:flex items-center gap-stack-lg">
+<a class="font-button text-button text-primary dark:text-on-surface border-b border-primary dark:border-on-surface pb-1 transition-colors duration-200" href="#">Productes</a>
+<a class="font-button text-button text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-on-surface transition-colors duration-200" href="#">Packs</a>
+<a class="font-button text-button text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-on-surface transition-colors duration-200" href="#">Sobre nosaltres</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary hover:opacity-80 transition-opacity">shopping_basket</button>
+<button class="md:hidden material-symbols-outlined text-primary">menu</button>
+</div>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[90vh] flex items-center overflow-hidden transition-all duration-1000 opacity-100">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A high-end, minimalist professional workspace with a clean wooden desk, neutral tones, and soft natural lighting. A focused professional is working with impeccable posture, using a sleek aluminum laptop riser that keeps the screen at eye level. The overall atmosphere is calm, quiet luxury, and wellness-focused, emphasizing ergonomic alignment and productivity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBZFyyHyF_g6NN7SLMB2bYuVi1sJ2ocdww2UrremX8Q9kcyuIAR-ez1xAiWwnCTg46C4pp6bPIkG07pY16EZV-DfWxF95cBT-7LUFCxqGbXT7KGcx-gsGATcuA8BD2g8r1wcS_cbySH_2I4lmmO8c8FbU5SdCwDG5kliMt-KmiJn2sGN-jFftclC1mNpTJDCgr0s0BpjBqzC7hEZmPQPMQIKN7Uz66U3fWpIgYYe7cnud7OKRG9jqhfH1dG4HGb4pzu7I0cldT_ew">
+<div class="absolute inset-0 bg-black/5"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-6 md:px-margin-desktop">
+<div class="max-w-2xl bg-surface/80 backdrop-blur-md p-stack-lg md:p-12 border border-outline-variant/20">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-stack-md leading-tight">
+                        Treballa sense dolor, <span class="block font-bold">amb estil.</span>
+</h1>
+<p class="font-body-lg text-body-lg mb-stack-lg text-on-surface-variant">
+                        Curació d'eines ergonòmiques per a professionals que busquen l'equilibri entre rendiment i benestar físic.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 font-button text-button hover:opacity-90 transition-all">
+                            Descobreix els packs
+                        </button>
+<button class="border border-primary text-primary px-8 py-4 font-button text-button hover:bg-primary hover:text-on-primary transition-all">
+                            Catàleg complet
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Before / After Comparison -->
+<section class="py-section-gap px-6 md:px-margin-desktop max-w-container-max mx-auto transition-all duration-1000 opacity-0 opacity-100">
+<div class="text-center mb-stack-lg">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.2em]">Transformació</span>
+<h2 class="font-headline-md text-headline-md mt-2">La teva esquena t'ho agrairà</h2>
+</div>
+<div class="relative aspect-video md:aspect-[21/9] overflow-hidden group cursor-ew-resize">
+<!-- After Image (Better Posture) -->
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Split comparison view: The right side shows a person with perfect ergonomic posture, spine aligned, shoulders relaxed, using an Erganis laptop stand and lumbar support. The lighting is bright, airy, and warm, reflecting a state of professional comfort and focus. The background is a clean, organized modern office." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsOqDVwZPw7Van79Q0glWFd46wXKfwUHye_l-VCQhAAvmfckhfXy6tyV2iIt767_ML17fOOTTMh9vh3voa47sMOuhs-twXA8dQvf4-mJQZlqxerzJS2J1jUKpsMf-YQQgRmFlYp97O2rUc7EAxVnnOOPjji_a9Y5zv7H7_d6aVbrfHdamC3qKPwj7czi4F4-B6VinKiPZFawGwoa0RSRlAeQzEoGT6YLcHdK8ysqdj9tWDL4mcvKG-kryvEfH09SyVDhGBO9quJT0">
+<!-- Before Image (Poor Posture) -->
+<div class="absolute inset-0 w-full h-full overflow-hidden reveal-content transition-all duration-75" style="--percent: 50%;">
+<img class="absolute inset-0 w-full h-full object-cover grayscale-[30%]" data-alt="Split comparison view: The left side shows a person with poor posture, slouching over a laptop on a flat desk, neck strained downward, shoulders rounded. The lighting is slightly cooler and harsher to emphasize physical discomfort and stress. The background is slightly cluttered." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu7yYQkJV8nx_P9rbRXKwUgNWPMPzslyVjTCu1-YwPklClnFYp-SNqdsYFBOl1wOBbScyvyOUhVl9L_Da9-xzw5DCT-y5Rmh68hABPQdu5CHlQt_KaW-hPPgoSiwwBCyd67gjqHSmm8ekuhg3OGRp2L8dFYi4ZV-plOnfOtdEMHyWz65c_hnSr0bKdG7_Z3QUZ-kuyZwc1uc9IA-aaBPRuiXanujtPOIMm2cSA5JebYmaspIyqpim469Echf6iVc0z-iS36IFbQyU">
+</div>
+<!-- Slider Handle -->
+<div class="absolute inset-y-0 left-1/2 w-1 bg-white shadow-xl pointer-events-none transform -translate-x-1/2 z-20" id="slider-handle">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white text-primary p-2 rounded-full border border-outline-variant">
+<span class="material-symbols-outlined align-middle">unfold_more_double</span>
+</div>
+</div>
+<input class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-30" id="posture-slider" max="100" min="0" type="range" value="50">
+</div>
+<div class="grid grid-cols-2 mt-stack-md text-center">
+<div class="font-label-caps text-label-caps text-on-surface-variant">ABANS (TENSIÓ)</div>
+<div class="font-label-caps text-label-caps text-primary font-bold">DESPRÉS (ALINEACIÓ)</div>
+</div>
+</section>
+<!-- Featured Products -->
+<section class="bg-surface-container-low py-section-gap transition-all duration-1000 opacity-0 opacity-100">
+<div class="max-w-container-max mx-auto px-6 md:px-margin-desktop">
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.2em]">Productes destacats</span>
+<h2 class="font-headline-md text-headline-md mt-2">Solucions essencials</h2>
+</div>
+<a class="hidden md:block font-button text-button border-b border-primary pb-1" href="#">Veure tot</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Product Card 1 -->
+<div class="group">
+<div class="aspect-square bg-white overflow-hidden mb-stack-md transition-all">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Minimalist product photography of a premium matte black aluminum laptop riser. The stand is shown on a clean white surface with soft shadows, highlighting its elegant geometric design and robust build quality. No clutter, pure editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZeKKq8n6xpHNg_WVOvAwC7hDLpYGEoLv7asJpx3xAvMSC0M5s9B0lj8aJmpZXd_OdSqDbbdQCKBbtrihbs4adC_BzgO1-f5_nuSCCmd80vLJVi07BjXHSfPEPPgGr5rpjGrxhZatLj9hdQrGG-RNuqCQeTWrFB7jeSBXbo-9DGBg8DHLcFKmWz0MO9b7S78eXgvEUxncA25LdMN1bEY7FU2yuWgho39qnSLRax7Pbf3qp3VF3j4kWO39fdjN5c4pZ7JtqFTdjulg">
+</div>
+<h3 class="font-headline-sm text-headline-sm">Suport per a portàtil</h3>
+<p class="text-on-surface-variant mb-stack-md">Eleva la teva mirada i allibera el coll.</p>
+<p class="font-bold text-primary mb-stack-md">65,00€</p>
+<button class="w-full border border-primary py-3 font-button text-button hover:bg-primary hover:text-on-primary transition-all">Afegir a la cistella</button>
+</div>
+<!-- Product Card 2 -->
+<div class="group">
+<div class="aspect-square bg-white overflow-hidden mb-stack-md transition-all">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close-up shot of a discreet, high-tech posture corrector made from soft, breathable grey fabric. The product is displayed in a minimalist medical-grade aesthetic, emphasizing its lightweight and invisible-under-clothes design. Soft focus background of a home office." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZE53X1qW4UMMsx-t1UUD7T9aEjmDqfHyRZVH2eEgLCWAaL5BSpRxkJFKhfy82OaIw4Pyvf0_KFRpi0hyCFJIrM-hTnHZ5EHakTcD6c0_Ww0QYDnaikLaAFzj4-ecfTRr7oRGy41U0HFFUdvaJwcYsf_CTp-SJrO7WLsmnzutXklGWUN3e63s-uYkb-qkJQA6Xe7_PoHB0IfeiKPuMquwf4ni05Rd_8eA0gTSgcNo_kOqoK_UQSR1j-DyM2OtX5s7tuytxMmGNFws">
+</div>
+<h3 class="font-headline-sm text-headline-sm">Corrector de postura</h3>
+<p class="text-on-surface-variant mb-stack-md">Recordatori tàctil per a una esquena recta.</p>
+<p class="font-bold text-primary mb-stack-md">45,00€</p>
+<button class="w-full border border-primary py-3 font-button text-button hover:bg-primary hover:text-on-primary transition-all">Afegir a la cistella</button>
+</div>
+<!-- Product Card 3 -->
+<div class="group">
+<div class="aspect-square bg-white overflow-hidden mb-stack-md transition-all">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A curated bundle pack of ergonomic tools including a laptop riser, an ergonomic mouse, and a posture corrector. All items are coordinated in a sleek matte black and slate grey palette, arranged artistically on a light wood desk. The lighting is warm and inviting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj45zM-gUbOsLvbBzgY3EgaV51XP5xNFGvSPfT1r6ob3wLStdHfg-gIBT5VL92cU7bq1yXDvmxFtV_GOwqzOtV95-_yWX4OKTSJS5HQ3BF6uumI78io9izQFnw-vnppZ9pXQTqVlahH4lY1txhHDwgTHnLXjmjHTf-VI6gb8doHUaDyZ5gc4pPHzii9rcJ6IREFHQk-pBZ2EdANQCHYyQ05RvSfAGqzyJotxBAYpjHpeiOkxK6LldZggVoupgBtJL2yJbhDwTV6v0">
+</div>
+<h3 class="font-headline-sm text-headline-sm">Pack combinat</h3>
+<p class="text-on-surface-variant mb-stack-md">El kit complet per a la teva oficina a casa.</p>
+<p class="font-bold text-primary mb-stack-md">99,00€</p>
+<button class="w-full bg-primary text-on-primary py-3 font-button text-button hover:opacity-90 transition-all">Comprar ara</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials & Disclaimer -->
+<section class="py-section-gap px-6 md:px-margin-desktop max-w-container-max mx-auto overflow-hidden transition-all duration-1000 opacity-0 opacity-100">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center">
+<div class="space-y-stack-lg">
+<div class="p-8 bg-surface-container border-l-4 border-secondary">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4">format_quote</span>
+<p class="font-body-lg italic mb-6">"Després de dues setmanes utilitzant el suport d'Erganis, els meus mals de cap al final de la jornada han desaparegut. Una inversió en salut."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-outline-variant"></div>
+<div>
+<p class="font-bold">Marc Rovira</p>
+<p class="text-label-caps">Desenvolupador Senior</p>
+</div>
+</div>
+</div>
+<div class="p-8 border border-outline-variant/30">
+<div class="flex items-start gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined mt-1">info</span>
+<p class="text-sm">
+<strong>Nota mèdica:</strong> Els productes d'Erganis són eines de suport per a la comoditat i la higiene postural. No substitueixen el tractament mèdic professional ni són prescripcions per a patologies cròniques. Consulteu el vostre fisioterapeuta per a casos específics.
+                            </p>
+</div>
+</div>
+</div>
+<div class="relative h-[400px] md:h-[600px]">
+<img class="w-full h-full object-cover" data-alt="A portrait of a relaxed professional in a bright, modern studio. They are leaning back slightly in an ergonomic chair, looking at a screen out of frame with a peaceful expression. The lighting is soft and golden, suggesting a pain-free workday. High whitespace and high-end editorial feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1cXoWaQSAAsbal8cenWljooydLf6KROuIc_-rny9CDI8qxuHKXM7XjLJsPgr-Z64dnP6DdmWB0j1IWwSKtU9MP29GQtJYRee9wPRAc5gUsiAhnmfZFkY-CHDzT7pJtCbE7bwc1paeO6LrwUBcqVY0cSRP7QYIWmGQdVzPu7SMsRJCOiweDGYQ3Rod1F1LVUEpJd1H3cDIi3LI3XMhmP42t48orxHh4UK0KAdKXBuZEZEP-TAi-dvkpZyTjhm3Lr_dN_hKCaWC-0k">
+<div class="absolute bottom-10 -left-10 bg-white p-8 border border-outline-variant hidden md:block">
+<h4 class="font-headline-sm">+2,000</h4>
+<p class="font-label-caps">Professionals cuidats</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Lead Magnet Form -->
+<section class="bg-primary text-on-primary py-section-gap relative overflow-hidden transition-all duration-1000 opacity-0 opacity-100">
+<div class="absolute inset-0 opacity-10">
+<div class="absolute top-0 left-0 w-64 h-64 border border-white rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+<div class="absolute bottom-0 right-0 w-96 h-96 border border-white rounded-full translate-x-1/3 translate-y-1/3"></div>
+</div>
+<div class="relative z-10 max-w-2xl mx-auto px-6 text-center">
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-[0.2em] mb-4 block">Recursos gratuïts</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md mb-stack-md">Guia dels 5 Minuts</h2>
+<p class="font-body-lg mb-stack-lg text-on-primary-container">
+                    La rutina de mobilitat essencial per a qualsevol que passi més de 6 hores davant d'una pantalla. Redueix la rigidesa immediatament.
+                </p>
+<form class="flex flex-col sm:flex-row gap-4">
+<input class="flex-1 px-6 py-4 bg-white/10 border border-white/20 text-white placeholder:text-white/50 focus:bg-white/20 focus:outline-none transition-all" placeholder="El teu correu electrònic" type="email">
+<button class="bg-white text-primary px-8 py-4 font-button text-button hover:bg-surface-container-high transition-all">Enviar la guia</button>
+</form>
+<p class="mt-4 text-xs text-on-primary-container/60">Respectem la teva privadesa. Sense correu brossa.</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-lowest border-t border-outline-variant/10">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg px-6 md:px-margin-desktop py-12 w-full max-w-container-max mx-auto">
+<div class="space-y-4">
+<div class="font-headline-sm text-headline-sm font-bold text-primary">Erganis</div>
+<p class="font-body-md text-on-surface-variant max-w-xs">Elevant l'estàndard del treball digital a través de l'ergonomia conscient i el disseny minimalista.</p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="flex flex-col gap-2">
+<span class="font-label-caps text-label-caps mb-2 text-primary">Explorar</span>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Productes</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Packs</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Blog</a>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label-caps text-label-caps mb-2 text-primary">Suport</span>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">FAQ</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Policies</a>
+</div>
+</div>
+<div class="flex flex-col justify-between">
+<div class="flex gap-4">
+<a class="material-symbols-outlined text-on-surface-variant hover:text-primary" href="#">share</a>
+<a class="material-symbols-outlined text-on-surface-variant hover:text-primary" href="#">mail</a>
+</div>
+<p class="text-xs text-on-surface-variant/70 leading-relaxed mt-4">
+                    © 2024 Erganis. Professional well-being through curated ergonomics. Medical disclaimer: Products are tools for comfort, not medical prescriptions.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        // Posture Slider Logic
+        const slider = document.getElementById('posture-slider');
+        const revealContent = document.querySelector('.reveal-content');
+        const sliderHandle = document.getElementById('slider-handle');
+
+        if(slider) {
+            slider.addEventListener('input', (e) => {
+                const value = e.target.value;
+                revealContent.style.setProperty('--percent', `${value}%`);
+                sliderHandle.style.left = `${value}%`;
+            });
+        }
+
+        // Simple Fade in on Scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+        
+        // Immediate show hero
+        const hero = document.querySelector('section');
+        if(hero) {
+            hero.classList.remove('opacity-0', 'translate-y-10');
+            hero.classList.add('opacity-100');
+        }
+    </script>
+
+
+</body></html>
